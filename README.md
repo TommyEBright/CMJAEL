@@ -4,7 +4,9 @@
 
 A Python notebook and Excel workbook for analysing countermovement jumps where handheld dumbbells are released on the way down. They find when the dumbbells were released, split the jump into phases and calculate a small set of variables, using vertical ground reaction force from one force platform or two.
 
-**To try it,** click the button above, then **Runtime > Run all**. It runs on the trial data for this study, so there is nothing to set up. To use your own trials, follow the instructions at the top of the notebook. Reports are saved in a `Results` folder next to the trials you run, and nothing is sent back to GitHub.
+**To try it,** click the button above, then **Runtime > Run all**. It runs on the trial data for this study, so there is nothing to set up.
+
+**To use your own trials,** change `trials` in Step 1 to **My trials, saved in Google Drive**, then **Runtime > Run all**. Click through to connect your Drive, then click **Choose Files** and pick your trials from anywhere on your computer. Everything is saved in a folder called `CMJAEL` in your Drive. If you can't use Google Drive, there is an option to download your results instead. Nothing is sent back to GitHub.
 
 **Prefer Excel?** Download `CMJAEL_Workbook.xlsx`, which does the same analysis without any code.
 
